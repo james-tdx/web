@@ -1,0 +1,13 @@
+{
+  "name": "precious-metals-store",
+  "version": "1.0.0",
+  "description": "E-commerce website for precious metals",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
